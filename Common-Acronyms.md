@@ -1,1 +1,1 @@
-MCOD -> multiple cause of death; refers to the files that store MCOD data in them. Starting in 2016, these are already in VRBIS files, but before, they are separate and need to be merged with VRBIS to get multiple cause codes for VRBIS deaths
+**MCOD** -> multiple cause of death; refers to the files that store MCOD data in them. Starting in 2016, these are already in VRBIS files, but before, they are separate and need to be merged with VRBIS to get multiple cause codes for VRBIS deaths
