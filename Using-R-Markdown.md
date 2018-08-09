@@ -1,0 +1,3 @@
+R markdown is a file type used in R studio that is similar to a do-file in Stata. To use R Markdown, you must have R Studio. R Studio is free and instructions for downloading it are [here](https://www.rstudio.com/products/rstudio/download/).
+
+Once you have R Studio, go to File > New File > R Markdown. Give the document a name and click OK. Once you've read the text starting at line 12 (## R Markdown), delete it and paste in the code from any of the R files on this site. 
