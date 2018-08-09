@@ -14,7 +14,7 @@ The code is divided into chunks. You can run the code couple ways:
 
 Syntax
 -----
-* a # in front of a line means R doesn't read the line. Comment lines start with a #
+* Comment lines start with a #
 * the '<-' and '=' operators are used to create objects. The two symbols can be used interchangeably
 * to get more information about a given function, just type a ? before it in the command line (ex: ?paste)
 
