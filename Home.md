@@ -2,7 +2,7 @@ Welcome to the VRBIS-Cleaning wiki!
 -----
 Here you'll find information about: 
 
-* [Alcohol Information](https://github.com/smcepi/Alcohol-Drug-Deaths/wiki/Alcohol Information)
+* [Alcohol Information](https://github.com/smcepi/Alcohol-Drug-Deaths/wiki/Alcohol-Information)
 * [Common Terms](https://github.com/smcepi/Alcohol-Drug-Deaths/wiki/Common-Acronyms)
 * CSTE metrics
 * Extra bits of code
