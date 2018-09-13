@@ -6,7 +6,7 @@ Once you have R Studio, go to File > New File > R Markdown. Give the document a 
 
 Running the code
 -----
-The code is divided into chunks. You can run the code couple ways:
+The code is divided into chunks. You can run the code in a couple of ways:
 
 * click the green triangle (or play button) at the far right of the line that starts with ```{r}
  * this runs all of the code in a given chunk at once
